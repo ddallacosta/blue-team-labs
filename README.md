@@ -12,3 +12,8 @@ Analisi di email sospette e individuazione di possibili indicatori di phishing a
 ### 🚨 [Splunk Alert Investigation](splunk-alert-investigation)
 
 Triage e investigazione di alert di sicurezza in ambiente SOC simulato con Splunk, verifica degli indicatori tramite VirusTotal, classificazione della gravità ed escalation degli eventi.
+
+
+### 🔥 [pfSense Firewall Basics](pfsense-firewall-basics)
+
+Configurazione introduttiva di pfSense in ambiente virtualizzato, con creazione e verifica di regole firewall per il filtraggio del traffico di rete.
